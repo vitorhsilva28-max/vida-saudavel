@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vida Saudável - Evolução Mensal</title>
+  <link rel="stylesheet" href="/css/evolucao.css">
+</head>
+<body>
+
+  <header>
+    <a href="#" class="logo">
+      <div class="icone-logo-box">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M6.5 6.5v11"/>
+          <path d="M17.5 6.5v11"/>
+          <path d="M3.5 8.5v7"/>
+          <path d="M20.5 8.5v7"/>
+          <path d="M6.5 12h11"/>
+        </svg>
+      </div>
+      <div class="texto-logo">
+        <span>VIDA</span>
+        <span class="destaque-logo">SAUDÁVEL</span>
+      </div>
+    </a>
+
+    <nav class="menu">
+      <a href="#">Home</a>
+      <a href="#">Exercícios</a>
+      <a href="#">Metas</a>
+      <a href="#" class="ativo">Evolução</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="titulo-pagina">
+      <h1>ACOMPANHE SUA EVOLUÇÃO</h1>
+      <p>Registre suas medidas, cargas e frequência para visualizar seu progresso mês a mês.</p>
+    </section>
+
+    <section class="grade-resumo">
+      <div class="cartao">
+        <div class="titulo-cartao">Peso Atual</div>
+        <div class="valor-cartao" id="stat-peso">76.5 kg</div>
+        <div class="variacao-cartao" id="diff-peso">-3.5 kg desde o início</div>
+      </div>
+
+      <div class="cartao">
+        <div class="titulo-cartao">Massa Muscular</div>
+        <div class="valor-cartao" id="stat-massa">36.2 kg</div>
+        <div class="variacao-cartao" id="diff-massa">+2.4 kg de ganho</div>
+      </div>
+
+      <div class="cartao">
+        <div class="titulo-cartao">Gordura Corporal</div>
+        <div class="valor-cartao" id="stat-gordura">16.8%</div>
+        <div class="variacao-cartao" id="diff-gordura">-4.2% reduzido</div>
+      </div>
+
+      <div class="cartao">
+        <div class="titulo-cartao">Treinos no Mês</div>
+        <div class="valor-cartao" id="stat-treinos">22 dias</div>
+        <div class="variacao-cartao" id="diff-treinos">Consistência de 92%</div>
+      </div>
+    </section>
+
+    <section class="area-grafico">
+      <div class="topo-grafico">
+        <h2 id="titulo-grafico">Histórico de Peso (kg)</h2>
+        <div class="abas">
+          <button class="aba ativa" onclick="mudarMetrica('peso', this)">Peso (kg)</button>
+          <button class="aba" onclick="mudarMetrica('massa', this)">Massa Magra (kg)</button>
+          <button class="aba" onclick="mudarMetrica('treinos', this)">Treinos / Mês</button>
+        </div>
+      </div>
+
+      <div class="grafico-barras" id="grafico-barras"></div>
+      <div class="meses-grafico" id="meses-grafico"></div>
+    </section>
+
+    <section class="grade-inferior">
+      <div class="caixa">
+        <h2>Registro Mensal Detalhado</h2>
+        <div class="area-tabela">
+          <table>
+            <thead>
+              <tr>
+                <th>Mês</th>
+                <th>Peso</th>
+                <th>Massa Magra</th>
+                <th>Gordura</th>
+                <th>Supino / Agach.</th>
+                <th>Treinos</th>
+              </tr>
+            </thead>
+            <tbody id="tabela-corpo"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="caixa">
+        <h2>Registrar Novo Mês</h2>
+        <form id="form-evolucao">
+          <div class="linha-form">
+            <div class="campo">
+              <label for="mes">Mês</label>
+              <select id="mes" required>
+                <option value="Jul">Julho</option>
+                <option value="Ago">Agosto</option>
+                <option value="Set">Setembro</option>
+                <option value="Out">Outubro</option>
+                <option value="Nov" selected>Novembro</option>
+                <option value="Dez">Dezembro</option>
+              </select>
+            </div>
+            <div class="campo">
+              <label for="treinos">Treinos no mês</label>
+              <input type="number" id="treinos" placeholder="Ex: 20" min="1" max="31" required>
+            </div>
+          </div>
+
+          <div class="linha-form">
+            <div class="campo">
+              <label for="peso">Peso (kg)</label>
+              <input type="number" step="0.1" id="peso" placeholder="Ex: 75.8" required>
+            </div>
+            <div class="campo">
+              <label for="massa">Massa Magra (kg)</label>
+              <input type="number" step="0.1" id="massa" placeholder="Ex: 36.8" required>
+            </div>
+          </div>
+
+          <div class="linha-form">
+            <div class="campo">
+              <label for="gordura">Gordura (%)</label>
+              <input type="number" step="0.1" id="gordura" placeholder="Ex: 16.0" required>
+            </div>
+            <div class="campo">
+              <label for="cargas">Supino / Agachamento</label>
+              <input type="text" id="cargas" placeholder="Ex: 70kg / 95kg" required>
+            </div>
+          </div>
+
+          <button type="submit" class="botao">Salvar Evolução</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    © 2026 Vida Saudável. Todos os direitos reservados.
+  </footer>
+
+  <script>
+    const dadosEvolucao = [
+      { mes: 'Jan', peso: 80.0, massa: 33.8, gordura: 21.0, cargas: '50kg / 70kg', treinos: 14 },
+      { mes: 'Fev', peso: 79.1, massa: 34.3, gordura: 19.9, cargas: '55kg / 75kg', treinos: 16 },
+      { mes: 'Mar', peso: 78.2, massa: 34.9, gordura: 18.8, cargas: '60kg / 80kg', treinos: 18 },
+      { mes: 'Abr', peso: 77.6, massa: 35.4, gordura: 18.0, cargas: '62kg / 85kg', treinos: 19 },
+      { mes: 'Mai', peso: 77.0, massa: 35.8, gordura: 17.3, cargas: '65kg / 90kg', treinos: 21 },
+      { mes: 'Jun', peso: 76.5, massa: 36.2, gordura: 16.8, cargas: '68kg / 92kg', treinos: 22 }
+    ];
+
+    let metricaAtual = 'peso';
+
+    function renderizarTudo() {
+      atualizarCards();
+      renderizarGrafico();
+      renderizarTabela();
+    }
+
+    function atualizarCards() {
+      const primeiro = dadosEvolucao[0];
+      const ultimo = dadosEvolucao[dadosEvolucao.length - 1];
+
+      document.getElementById('stat-peso').textContent = `${ultimo.peso.toFixed(1)} kg`;
+      const diffPeso = (ultimo.peso - primeiro.peso).toFixed(1);
+      document.getElementById('diff-peso').textContent = `${diffPeso > 0 ? '+' : ''}${diffPeso} kg desde ${primeiro.mes}`;
+
+      document.getElementById('stat-massa').textContent = `${ultimo.massa.toFixed(1)} kg`;
+      const diffMassa = (ultimo.massa - primeiro.massa).toFixed(1);
+      document.getElementById('diff-massa').textContent = `${diffMassa >= 0 ? '+' : ''}${diffMassa} kg desde ${primeiro.mes}`;
+
+      document.getElementById('stat-gordura').textContent = `${ultimo.gordura.toFixed(1)}%`;
+      const diffGordura = (ultimo.gordura - primeiro.gordura).toFixed(1);
+      document.getElementById('diff-gordura').textContent = `${diffGordura > 0 ? '+' : ''}${diffGordura}% desde ${primeiro.mes}`;
+
+      document.getElementById('stat-treinos').textContent = `${ultimo.treinos} dias`;
+      const consistencia = Math.min(100, Math.round((ultimo.treinos / 24) * 100));
+      document.getElementById('diff-treinos').textContent = `Consistência de ${consistencia}%`;
+    }
+
+    function mudarMetrica(metrica, botao) {
+      metricaAtual = metrica;
+      document.querySelectorAll('.aba').forEach(btn => btn.classList.remove('ativa'));
+      botao.classList.add('ativa');
+
+      const titulos = {
+        peso: 'Histórico de Peso (kg)',
+        massa: 'Evolução de Massa Magra (kg)',
+        treinos: 'Frequência de Treinos no Mês'
+      };
+      document.getElementById('titulo-grafico').textContent = titulos[metrica];
+      renderizarGrafico();
+    }
+
+    function renderizarGrafico() {
+      const grafico = document.getElementById('grafico-barras');
+      const meses = document.getElementById('meses-grafico');
+      grafico.innerHTML = '';
+      meses.innerHTML = '';
+
+      const valores = dadosEvolucao.map(item => item[metricaAtual]);
+      const maxVal = Math.max(...valores) * 1.1;
+
+      dadosEvolucao.forEach(item => {
+        const val = item[metricaAtual];
+        const alturaPercent = Math.max(10, Math.round((val / maxVal) * 100));
+        const sufixo = metricaAtual === 'treinos' ? 'd' : 'kg';
+
+        const col = document.createElement('div');
+        col.className = 'coluna';
+        col.innerHTML = `
+          <span class="valor-barra">${val}${sufixo}</span>
+          <div class="barra" style="height: ${alturaPercent}%"></div>
+        `;
+        grafico.appendChild(col);
+
+        const lbl = document.createElement('div');
+        lbl.className = 'nome-mes';
+        lbl.textContent = item.mes;
+        meses.appendChild(lbl);
+      });
+    }
+
+    function renderizarTabela() {
+      const tbody = document.getElementById('tabela-corpo');
+      tbody.innerHTML = '';
+
+      [...dadosEvolucao].reverse().forEach(item => {
+        const tr = document.createElement('tr');
+        tr.innerHTML = `
+          <td><strong>${item.mes}</strong></td>
+          <td>${item.peso.toFixed(1)} kg</td>
+          <td>${item.massa.toFixed(1)} kg</td>
+          <td>${item.gordura.toFixed(1)}%</td>
+          <td>${item.cargas}</td>
+          <td class="destaque-verde">${item.treinos} dias</td>
+        `;
+        tbody.appendChild(tr);
+      });
+    }
+
+    document.getElementById('form-evolucao').addEventListener('submit', function(e) {
+      e.preventDefault();
+
+      const novoRegistro = {
+        mes: document.getElementById('mes').value,
+        peso: parseFloat(document.getElementById('peso').value),
+        massa: parseFloat(document.getElementById('massa').value),
+        gordura: parseFloat(document.getElementById('gordura').value),
+        cargas: document.getElementById('cargas').value,
+        treinos: parseInt(document.getElementById('treinos').value, 10)
+      };
+
+      const indiceExistente = dadosEvolucao.findIndex(d => d.mes === novoRegistro.mes);
+      if (indiceExistente >= 0) {
+        dadosEvolucao[indiceExistente] = novoRegistro;
+      } else {
+        dadosEvolucao.push(novoRegistro);
+      }
+
+      renderizarTudo();
+      this.reset();
+    });
+
+    renderizarTudo();
+  </script>
+</body>
+</html>

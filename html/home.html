@@ -1,107 +1,109 @@
 <!DOCTYPE html>
-<html lang="pt-br">
-
+<html lang="pt-BR">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Vida Saudavel</title>
-
+  <title>Vida Saudável - Home</title>
   <link rel="stylesheet" href="/css/home.css">
 </head>
-
 <body>
 
-
-  <header class="header">
-    <div class="logo">
-      <span class="logo-icon">🏋️</span>
-      <div class="logo-text">
-        <span>VIDA</span>
-        <span>SAUDAVEL</span>
+  <header>
+    <a href="/html/home.html" class="logo">
+      <div class="logo-icone">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M6.5 6.5v11"/>
+          <path d="M17.5 6.5v11"/>
+          <path d="M3.5 8.5v7"/>
+          <path d="M20.5 8.5v7"/>
+          <path d="M6.5 12h11"/>
+        </svg>
       </div>
-    </div>
-    <nav class="nav-menu">
-      <a href="/html/home.html" class="active">Home</a>
+      <div class="logo-texto">
+        <span>VIDA</span>
+        <span class="verde">SAUDÁVEL</span>
+      </div>
+    </a>
+
+    <nav class="menu">
+      <a href="/html/home.html" class="ativo">Home</a>
       <a href="/html/exerc.html">Exercícios</a>
       <a href="/html/metas.html">Metas</a>
+      <a href="/html/evolucao.html">Evolução</a>
     </nav>
   </header>
 
+  <main>
+    <div class="principal">
+      <section class="esquerda">
+        <h1 class="titulo">COMECE SUA JORNADA FITNESS HOJE!</h1>
+        <p class="subtitulo">Transforme sua rotina com treinos estruturados, metas diárias alcançáveis e acompanhamento real da sua evolução física e mental.</p>
 
-  <main class="container">
+        <section class="beneficios">
+          <div class="beneficio">
+            <span class="icone">ϟ</span>
+            <div class="texto">
+              <h3>Mais energia</h3>
+              <p>no seu dia a dia</p>
+            </div>
+          </div>
 
-    <section class="content-left">
-      <h1 class="hero-title">COMECE SUA JORNADA FITNESS HOJE !</h1>
+          <div class="beneficio">
+            <span class="icone">♧</span>
+            <div class="texto">
+              <h3>Saúde mental</h3>
+              <p>mais equilibrada</p>
+            </div>
+          </div>
 
-      <section class="beneficios">
+          <div class="beneficio">
+            <span class="icone">◎</span>
+            <div class="texto">
+              <h3>Metas reais</h3>
+              <p>e alcançáveis</p>
+            </div>
+          </div>
 
-        <div class="beneficio">
-          <span class="icone">ϟ</span>
-          <div class="texto">
-            <h3>Mais energia</h3>
-            <p>no seu dia a dia</p>
+          <div class="beneficio">
+            <span class="icone">☆</span>
+            <div class="texto">
+              <h3>Sua evolução</h3>
+              <p>é o nosso foco</p>
+            </div>
+          </div>
+        </section>
+
+        <div class="cards">
+          <div class="card">
+            <span class="card-icone">⚡</span>
+            <p>Pequenos passos, grandes conquistas</p>
+          </div>
+
+          <div class="card">
+            <span class="card-icone">🔄</span>
+            <p>Evolua no seu próprio ritmo</p>
+          </div>
+
+          <div class="card">
+            <span class="card-icone">📊</span>
+            <p>Acompanhe seu progresso</p>
           </div>
         </div>
-
-        <div class="beneficio">
-          <span class="icone">♧</span>
-          <div class="texto">
-            <h3>Saúde mental</h3>
-            <p>mais equilibrada</p>
-          </div>
-        </div>
-
-        <div class="beneficio">
-          <span class="icone">◎</span>
-          <div class="texto">
-            <h3>Metas reais</h3>
-            <p>e alcançáveis</p>
-          </div>
-        </div>
-
-        <div class="beneficio">
-          <span class="icone">☆</span>
-          <div class="texto">
-            <h3>Sua evolução</h3>
-            <p>é o nosso foco</p>
-          </div>
-        </div>
-
       </section>
 
-      <div class="cards-grid">
-        <div class="card">
-          <span class="card-icon">⏱️</span>
-          <p>Acompanhe Suas Conquistas</p>
-        </div>
-        <div class="card">
-          <span class="card-icon">🔄</span>
-          <p>Treinos Adaptáveis</p>
-        </div>
-        <div class="card">
-          <span class="card-icon">📊</span>
-          <p>Análises Baseadas em Dados</p>
-        </div>
-      </div>
-    </section>
+      <section class="direita">
+        <picture class="caixa-imagem">
+          <img src="/imagens&videos/imghalter.png" alt="Ilustração Halter" class="imagem">
+        </picture>
 
-    <section class="content-right">
-      <picture class="container-imagem">
-        <img src="/imagens&videos/imghalter.png" alt="Ilustração Halter" class="img-responsive">
-      </picture>
-
-      <button class="btn-vamos-la">
-        <nav class="nav button">
-          <a href="/html/exerc.html">Vamos lá</a> <!-- botao vamos lá - levar aos exercs -->
-        </nav>
-      </button>
-    </section>
-
+        <a href="/html/exerc.html" class="botao">Vamos lá</a>
+      </section>
+    </div>
   </main>
 
-  <footer class="footer">
-    <p>© 2026 Vida Saudável. Todos os direitos reservados.</p>
+  <footer>
+    © 2026 Vida Saudável. Todos os direitos reservados.
   </footer>
-</body>
 
+</body>
 </html>
