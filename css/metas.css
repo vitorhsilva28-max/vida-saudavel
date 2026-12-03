@@ -1,3 +1,4 @@
+/* cores do site */
 :root {
   --fundo: #000000;
   --caixa: #111315;
@@ -13,7 +14,7 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  font-family: 'Segoe UI', Arial, sans-serif;
 }
 
 body {
@@ -24,7 +25,7 @@ body {
   flex-direction: column;
 }
 
-/* Cabeçalho e Nova Logo Clean */
+/* header e menu */
 header {
   display: flex;
   justify-content: space-between;
@@ -37,27 +38,7 @@ header {
 .logo {
   display: flex;
   align-items: center;
-  gap: 14px;
   text-decoration: none;
-}
-
-.icone-logo-box {
-  width: 44px;
-  height: 44px;
-  background-color: var(--caixa);
-  border: 1px solid var(--borda);
-  border-radius: 12px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  color: var(--verde);
-  transition: all 0.25s ease;
-}
-
-.logo:hover .icone-logo-box {
-  border-color: var(--verde);
-  background-color: rgba(102, 224, 102, 0.08);
-  transform: translateY(-1px);
 }
 
 .texto-logo {
@@ -65,9 +46,9 @@ header {
   flex-direction: column;
   color: var(--texto);
   font-weight: 800;
-  font-size: 1.15rem;
-  line-height: 1.05;
-  letter-spacing: 1.2px;
+  font-size: 1.25rem;
+  line-height: 1.1;
+  letter-spacing: 1px;
 }
 
 .texto-logo .destaque-logo {
@@ -88,7 +69,7 @@ header {
   text-decoration: none;
   font-weight: 600;
   font-size: 0.95rem;
-  transition: color 0.2s ease;
+  transition: 0.2s;
 }
 
 .menu a:hover,
@@ -96,7 +77,7 @@ header {
   color: var(--verde);
 }
 
-/* Conteúdo Principal */
+/* parte principal */
 main {
   flex: 1;
   padding: 20px 6% 60px;
@@ -111,7 +92,7 @@ main {
 
 .titulo-pagina h1 {
   color: var(--verde);
-  font-size: clamp(1.8rem, 3.5vw, 2.8rem);
+  font-size: 2.4rem;
   font-weight: 900;
   text-transform: uppercase;
   letter-spacing: 1px;
@@ -123,7 +104,7 @@ main {
   font-size: 1rem;
 }
 
-/* Cartão de Resumo do Dia */
+/* caixa do progresso geral */
 .progresso-dia {
   background-color: var(--caixa);
   border: 1px solid var(--borda);
@@ -134,7 +115,7 @@ main {
   align-items: center;
   justify-content: space-between;
   gap: 25px;
-  transition: border-color 0.2s ease;
+  transition: 0.2s;
 }
 
 .progresso-dia:hover {
@@ -163,45 +144,29 @@ main {
 }
 
 .circulo-progresso {
-  width: 82px;
-  height: 82px;
+  width: 78px;
+  height: 78px;
   border-radius: 50%;
-  background: conic-gradient(var(--verde) 0% 25%, var(--borda) 25% 100%);
+  border: 5px solid var(--verde);
+  background-color: var(--fundo);
   display: flex;
   align-items: center;
   justify-content: center;
-  position: relative;
   flex-shrink: 0;
 }
 
-.circulo-progresso::before {
-  content: "";
-  position: absolute;
-  inset: 8px;
-  background-color: var(--caixa);
-  border-radius: 50%;
-}
-
 .circulo-progresso span {
-  position: relative;
-  z-index: 1;
   font-size: 1.05rem;
   font-weight: 800;
   color: var(--verde);
 }
 
-/* Grade de Metas */
+/* grade com os cards das metas */
 .lista-metas {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(2, 1fr);
   gap: 22px;
   margin-bottom: 40px;
-}
-
-@media (max-width: 850px) {
-  .lista-metas {
-    grid-template-columns: 1fr;
-  }
 }
 
 .meta {
@@ -212,9 +177,10 @@ main {
   display: flex;
   align-items: center;
   gap: 18px;
-  transition: transform 0.2s ease, border-color 0.2s ease, background-color 0.2s ease;
+  transition: 0.2s;
 }
 
+/* efeito ao passar o mouse no card da meta */
 .meta:hover {
   border-color: var(--verde);
   background-color: var(--caixa-hover);
@@ -222,7 +188,7 @@ main {
 }
 
 .meta.meta-concluida {
-  border-color: rgba(102, 224, 102, 0.45);
+  border-color: var(--verde);
 }
 
 .icone-meta {
@@ -240,7 +206,6 @@ main {
 
 .informacoes-meta {
   flex: 1;
-  min-width: 0;
 }
 
 .informacoes-meta h3 {
@@ -261,6 +226,7 @@ main {
   gap: 12px;
 }
 
+/* barra de progresso */
 .barra-progresso {
   height: 12px;
   flex: 1;
@@ -268,14 +234,12 @@ main {
   border: 1px solid var(--borda);
   border-radius: 20px;
   overflow: hidden;
-  cursor: pointer;
 }
 
 .barra-preenchida {
   height: 100%;
-  background: linear-gradient(90deg, #246b24 0%, var(--verde) 100%);
+  background-color: var(--verde);
   border-radius: 20px;
-  transition: width 0.3s ease;
 }
 
 .porcentagem {
@@ -286,32 +250,7 @@ main {
   text-align: right;
 }
 
-.controles-progresso {
-  display: flex;
-  gap: 5px;
-}
-
-.btn-ajuste {
-  background-color: var(--fundo);
-  border: 1px solid var(--borda);
-  color: var(--texto-cinza);
-  width: 26px;
-  height: 26px;
-  border-radius: 8px;
-  font-size: 0.9rem;
-  font-weight: 700;
-  cursor: pointer;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  transition: all 0.15s ease;
-}
-
-.btn-ajuste:hover {
-  border-color: var(--verde);
-  color: var(--verde);
-}
-
+/* bolinha de check do lado direito */
 .marcador-meta {
   width: 38px;
   height: 38px;
@@ -325,8 +264,7 @@ main {
   font-size: 1.1rem;
   font-weight: 900;
   color: transparent;
-  cursor: pointer;
-  transition: all 0.2s ease;
+  transition: 0.2s;
 }
 
 .marcador-meta:hover {
@@ -339,7 +277,7 @@ main {
   color: #000000;
 }
 
-/* Formulário de Nova Meta */
+/* formulario de nova meta */
 .caixa-nova-meta {
   background-color: var(--caixa);
   border: 1px solid var(--borda);
@@ -359,12 +297,6 @@ main {
   align-items: end;
 }
 
-@media (max-width: 900px) {
-  .form-nova-meta {
-    grid-template-columns: 1fr;
-  }
-}
-
 .campo label {
   display: block;
   font-size: 0.85rem;
@@ -382,7 +314,7 @@ main {
   border-radius: 10px;
   font-size: 0.95rem;
   outline: none;
-  transition: border-color 0.2s;
+  transition: 0.2s;
 }
 
 .campo input:focus,
@@ -399,20 +331,36 @@ main {
   font-size: 0.95rem;
   font-weight: 800;
   cursor: pointer;
-  transition: transform 0.15s ease, filter 0.2s ease;
-  white-space: nowrap;
+  transition: 0.2s;
 }
 
 .botao:hover {
-  filter: brightness(1.08);
+  opacity: 0.9;
   transform: scale(1.02);
 }
 
-/* Rodapé */
+/* rodape */
 footer {
   border-top: 1px solid var(--borda);
   text-align: center;
   padding: 22px 6%;
   color: var(--texto-cinza);
   font-size: 0.85rem;
+}
+
+/* responsivo */
+@media (max-width: 900px) {
+  .form-nova-meta {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 850px) {
+  .lista-metas {
+    grid-template-columns: 1fr;
+  }
+
+  .titulo-pagina h1 {
+    font-size: 1.8rem;
+  }
 }

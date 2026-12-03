@@ -1,3 +1,4 @@
+/* cores do site */
 :root {
   --fundo: #000000;
   --caixa: #111315;
@@ -13,7 +14,7 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  font-family: 'Segoe UI', Arial, sans-serif;
 }
 
 body {
@@ -24,7 +25,7 @@ body {
   flex-direction: column;
 }
 
-
+/* header e menu */
 header {
   display: flex;
   justify-content: space-between;
@@ -38,27 +39,7 @@ header {
 .logo {
   display: flex;
   align-items: center;
-  gap: 14px;
   text-decoration: none;
-}
-
-.logo-icone {
-  width: 46px;
-  height: 46px;
-  background-color: var(--caixa);
-  border: 1px solid var(--borda);
-  border-radius: 12px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  color: var(--verde);
-  transition: all 0.25s ease;
-}
-
-.logo:hover .logo-icone {
-  border-color: var(--verde);
-  background-color: rgba(102, 224, 102, 0.08);
-  transform: translateY(-1px);
 }
 
 .logo-texto {
@@ -66,9 +47,9 @@ header {
   flex-direction: column;
   color: var(--texto);
   font-weight: 800;
-  font-size: 1.2rem;
-  line-height: 1.05;
-  letter-spacing: 1.2px;
+  font-size: 1.25rem;
+  line-height: 1.1;
+  letter-spacing: 1px;
 }
 
 .logo-texto .verde {
@@ -89,7 +70,7 @@ header {
   text-decoration: none;
   font-weight: 600;
   font-size: 0.98rem;
-  transition: color 0.2s ease;
+  transition: 0.2s;
 }
 
 .menu a:hover,
@@ -97,7 +78,7 @@ header {
   color: var(--verde);
 }
 
-
+/* parte principal */
 main {
   flex: 1;
   padding: 15px 5% 60px;
@@ -117,7 +98,7 @@ main {
 
 .titulo {
   color: var(--verde);
-  font-size: clamp(1.9rem, 3.6vw, 2.9rem);
+  font-size: 2.4rem;
   font-weight: 900;
   text-transform: uppercase;
   letter-spacing: 1px;
@@ -138,26 +119,20 @@ main {
   border-radius: 50px;
   font-size: 1rem;
   font-weight: 800;
-  transition: transform 0.15s ease, filter 0.2s ease;
-  white-space: nowrap;
+  transition: 0.2s;
 }
 
 .botao:hover {
-  filter: brightness(1.08);
+  opacity: 0.9;
   transform: scale(1.03);
 }
 
+/* video e beneficios */
 .destaque {
   display: grid;
   grid-template-columns: 1.25fr 0.75fr;
   gap: 26px;
   margin-bottom: 45px;
-}
-
-@media (max-width: 980px) {
-  .destaque {
-    grid-template-columns: 1fr;
-  }
 }
 
 .caixa-video {
@@ -235,6 +210,7 @@ main {
   color: var(--cinza);
 }
 
+/* exercicios */
 .grupo-muscular {
   margin-bottom: 45px;
 }
@@ -268,17 +244,18 @@ main {
   gap: 20px;
 }
 
+/* card do exercicio */
 .item-exercicio {
   background-color: var(--caixa);
   border: 1px solid var(--borda);
   border-radius: 16px;
   overflow: hidden;
-  cursor: pointer;
   display: flex;
   flex-direction: column;
-  transition: transform 0.2s ease, border-color 0.2s ease, background-color 0.2s ease;
+  transition: 0.2s;
 }
 
+/* acende a borda e sobe o card quando passa o mouse */
 .item-exercicio:hover {
   border-color: var(--verde);
   background-color: var(--hover);
@@ -291,7 +268,6 @@ main {
   background-color: #08090a;
   border-bottom: 1px solid var(--borda);
   overflow: hidden;
-  position: relative;
 }
 
 .foto-exercicio img {
@@ -299,26 +275,12 @@ main {
   height: 100%;
   object-fit: cover;
   display: block;
-  transition: transform 0.3s ease;
+  transition: 0.3s;
 }
 
+/* zoom na foto ao passar o mouse */
 .item-exercicio:hover .foto-exercicio img {
   transform: scale(1.05);
-}
-
-.foto-placeholder {
-  display: none;
-  width: 100%;
-  height: 100%;
-  align-items: center;
-  justify-content: center;
-  font-size: 3rem;
-  background: radial-gradient(circle, rgba(102, 224, 102, 0.1) 0%, #08090a 75%);
-}
-
-.foto-placeholder.grande {
-  height: 280px;
-  font-size: 4.5rem;
 }
 
 .info-exercicio {
@@ -361,18 +323,12 @@ main {
   margin-top: 2px;
 }
 
-
+/* cards de baixo */
 .cards {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 20px;
   margin-top: 10px;
-}
-
-@media (max-width: 780px) {
-  .cards {
-    grid-template-columns: 1fr;
-  }
 }
 
 .card {
@@ -383,7 +339,7 @@ main {
   display: flex;
   align-items: center;
   gap: 18px;
-  transition: border-color 0.2s ease, transform 0.2s ease;
+  transition: 0.2s;
 }
 
 .card:hover {
@@ -393,7 +349,6 @@ main {
 
 .card-icone {
   font-size: 2.3rem;
-  flex-shrink: 0;
 }
 
 .card p {
@@ -402,88 +357,28 @@ main {
   color: var(--texto);
 }
 
-.modal {
-  position: fixed;
-  inset: 0;
-  background-color: rgba(0, 0, 0, 0.82);
-  backdrop-filter: blur(4px);
-  display: none;
-  align-items: center;
-  justify-content: center;
-  padding: 20px;
-  z-index: 100;
-}
-
-.modal.aberto {
-  display: flex;
-}
-
-.modal-caixa {
-  background-color: var(--caixa);
-  border: 1px solid var(--verde);
-  border-radius: 20px;
-  max-width: 540px;
-  width: 100%;
-  overflow: hidden;
-  position: relative;
-}
-
-.fechar {
-  position: absolute;
-  top: 14px;
-  right: 14px;
-  width: 34px;
-  height: 34px;
-  border-radius: 50%;
-  border: 1px solid var(--borda);
-  background-color: rgba(0, 0, 0, 0.75);
-  color: var(--texto);
-  font-size: 1rem;
-  cursor: pointer;
-  z-index: 2;
-}
-
-.fechar:hover {
-  border-color: var(--verde);
-  color: var(--verde);
-}
-
-.modal-imagem {
-  width: 100%;
-  height: 280px;
-  background-color: #08090a;
-}
-
-.modal-imagem img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  display: block;
-}
-
-.modal-texto {
-  padding: 24px;
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-}
-
-.modal-texto h3 {
-  font-size: 1.4rem;
-}
-
-.modal-texto .descricao {
-  color: var(--cinza);
-  font-size: 0.95rem;
-  line-height: 1.6;
-  margin-top: 6px;
-}
-
-
+/* rodape */
 footer {
   border-top: 1px solid var(--borda);
   text-align: center;
   padding: 22px 5%;
   color: var(--cinza);
   font-size: 0.88rem;
+}
+
+/* responsivo */
+@media (max-width: 980px) {
+  .destaque {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 780px) {
+  .titulo {
+    font-size: 1.8rem;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+  }
 }

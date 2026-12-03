@@ -1,105 +1,224 @@
 <!DOCTYPE html>
-<html lang="pt-br">
-
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Vida Saudável</title>
-    <link rel="stylesheet" href="/css/exerc2.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vida Saudável - Exercícios (Treino B)</title>
+  <link rel="stylesheet" href="/css/exerc.css">
 </head>
-
 <body>
 
-    <header class="header">
-        <nav class="nav-menu">
-            <a href="/html/home.html">Home</a>
-            <a href="/html/exerc.html" class="active">Exercícios</a>
-            <a href="/html/metas.html">Metas</a>
-        </nav>
-    </header>
+  <!-- cabeçalho -->
+  <header>
+    <a href="/html/home.html" class="logo">
+      <div class="logo-texto">
+        <span>VIDA</span>
+        <span class="verde">SAUDÁVEL</span>
+      </div>
+    </a>
 
-    <div class="logo">
-        <span class="logo-icon">🏋️‍♀️</span>
-        <div class="logo-text">
-            <span>VIDA</span>
-            <span>SAUDÁVEL</span>
-        </div>
+    <nav class="menu">
+      <a href="/html/home.html">Home</a>
+      <a href="/html/exerc.html" class="ativo">Exercícios</a>
+      <a href="/html/metas.html">Metas</a>
+      <a href="/html/evolucao.html">Evolução</a>
+    </nav>
+  </header>
+
+  <main>
+    
+    <!-- titulo e botao pro treino C -->
+    <div class="topo-pagina">
+      <div>
+        <h1 class="titulo">TREINO B - COSTAS E BÍCEPS</h1>
+        <p class="subtitulo">Confira os exercícios, séries e dicas de execução abaixo.</p>
+      </div>
+
+      <a href="/html/exerc3.html" class="botao">Ir para Treino C →</a>
     </div>
 
-    <h1 class="hero-title">Treino B</h1>
+    <!-- video e beneficios -->
+    <section class="destaque">
+      <div class="caixa-video">
+        <video controls>
+          <source src="/imagens&videos/treinoB.mp4" type="video/mp4">
+          Seu navegador não suporta a reprodução de vídeo.
+        </video>
+      </div>
 
-    <main class="main-container">
-
-        <section class="content-top">
-
-            <div class="content-left">
-
-                <div class="texto-lista">
-                    <h2>Músculos trabalhados</h2>
-
-                    <h3>Costas (5 exercícios)</h3>
-                    <ul>
-                        <li>Puxada Alta Frontal</li>
-                        <li>Remada Curvada c/ Barra</li>
-                        <li>Remada Baixa no Cabo</li>
-                        <li>Puxada com Braços Estendidos (Pulldown)</li>
-                        <li>Remada Unilateral c/ Halter (Serrote)</li>
-                    </ul>
-
-                    <h3>Bíceps e Antebraço (3 exercícios)</h3>
-                    <ul>
-                        <li>Rosca Direta c/ Barra W</li>
-                        <li>Rosca Martelo c/ Halteres</li>
-                        <li>Rosca Concentrada</li>
-                    </ul>
-
-                    <h2>Principais benefícios</h2>
-
-                    <ul>
-                        <li>Maximiza o desenvolvimento de largura e espessura das costas</li>
-                        <li>Fortalece os flexores do cotovelo</li>
-                        <li>Aproveita o padrão de movimento de "puxar" para fadigar o bíceps de forma sinérgica</li>
-                        <li>Otimiza o rendimento do treino e o tempo de descanso</li>
-                    </ul>
-                </div>
-
-                <a href="/html/exerc3.html" class="btn-Treino-B">
-                    Treino C
-                </a>
-
+      <div class="caixa-beneficios">
+        <h2>Principais Benefícios</h2>
+        <ul class="lista-beneficios">
+          <li>
+            <span class="check">✓</span>
+            <div>
+              <strong>Largura e espessura das costas</strong>
+              <p>Maximiza o desenvolvimento completo da musculatura dorsal.</p>
             </div>
-
-            <div class="content-right">
-                <div class="video-container">
-                    <iframe src="/imagens&videos/treinoB.mp4"
-                        title="TREINO DE COSTAS E BICEPS"
-                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                        allowfullscreen></iframe>
-                </div>
+          </li>
+          <li>
+            <span class="check">✓</span>
+            <div>
+              <strong>Fortalecimento dos flexores</strong>
+              <p>Trabalha intensamente os flexores do cotovelo e antebraço.</p>
             </div>
-
-        </section>
-
-        <section class="cards-grid">
-
-            <div class="card">
-                <span class="card-icon">💪</span>
-                <p>Aumenta a força e define os músculos.</p>
+          </li>
+          <li>
+            <span class="check">✓</span>
+            <div>
+              <strong>Sinergia nos movimentos de puxar</strong>
+              <p>Aproveita o padrão de puxada para fadigar o bíceps de forma eficiente.</p>
             </div>
-
-            <div class="card">
-                <span class="card-icon">🏋️‍♀️</span>
-                <p>Melhora a postura e queima calorias.</p>
+          </li>
+          <li>
+            <span class="check">✓</span>
+            <div>
+              <strong>Otimização de rendimento</strong>
+              <p>Equilibra o volume de treino e o tempo de recuperação muscular.</p>
             </div>
+          </li>
+        </ul>
+      </div>
+    </section>
 
-            <div class="card">
-                <span class="card-icon">🧠</span>
-                <p>Supera seus limites a cada treino.</p>
-            </div>
+    <!-- exercicios de costas -->
+    <section class="grupo-muscular">
+      <div class="cabecalho-grupo">
+        <h2>Costas</h2>
+        <span class="badge">5 exercícios</span>
+      </div>
 
-        </section>
+      <div class="grade-exercicios">
+        <article class="item-exercicio">
+          <div class="foto-exercicio">
+            <img src="/imagens/2a.png" alt="Puxada Alta Frontal">
+          </div>
+          <div class="info-exercicio">
+            <span class="tag">Largura Dorsal</span>
+            <h3>Puxada Alta Frontal</h3>
+            <p class="series">4 séries | 10-12 repetições</p>
+            <p class="dica">Puxe com os cotovelos apontando para baixo sem balançar o tronco.</p>
+          </div>
+        </article>
 
-    </main>
+        <article class="item-exercicio">
+          <div class="foto-exercicio">
+            <img src="/imagens/2b.png" alt="Remada Curvada com Barra">
+          </div>
+          <div class="info-exercicio">
+            <span class="tag">Espessura</span>
+            <h3>Remada Curvada c/ Barra</h3>
+            <p class="series">4 séries | 8-10 repetições</p>
+            <p class="dica">Abdômen contraído e coluna alinhada durante toda a série.</p>
+          </div>
+        </article>
+
+        <article class="item-exercicio">
+          <div class="foto-exercicio">
+            <img src="/imagens/2c.png" alt="Remada Baixa no Cabo">
+          </div>
+          <div class="info-exercicio">
+            <span class="tag">Polia Baixa</span>
+            <h3>Remada Baixa no Cabo</h3>
+            <p class="series">3 séries | 12 repetições</p>
+            <p class="dica">Evite curvar os ombros para frente no final do alongamento.</p>
+          </div>
+        </article>
+
+        <article class="item-exercicio">
+          <div class="foto-exercicio">
+            <img src="/imagens/2d.png" alt="Pulldown">
+          </div>
+          <div class="info-exercicio">
+            <span class="tag">Isolador</span>
+            <h3>Puxada Braços Estendidos (Pulldown)</h3>
+            <p class="series">3 séries | 12-15 repetições</p>
+            <p class="dica">Foco total na contração do grande dorsal sem flexionar o bíceps.</p>
+          </div>
+        </article>
+
+        <article class="item-exercicio">
+          <div class="foto-exercicio">
+            <img src="/imagens/2e.png" alt="Remada Unilateral Serrote">
+          </div>
+          <div class="info-exercicio">
+            <span class="tag">Unilateral</span>
+            <h3>Remada Unilateral c/ Halter (Serrote)</h3>
+            <p class="series">3 séries | 10-12 repetições</p>
+            <p class="dica">Alongue bem a escápula na descida e puxe em direção ao quadril.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- exercicios de biceps e antebraco -->
+    <section class="grupo-muscular">
+      <div class="cabecalho-grupo">
+        <h2>Bíceps e Antebraço</h2>
+        <span class="badge">3 exercícios</span>
+      </div>
+
+      <div class="grade-exercicios">
+        <article class="item-exercicio">
+          <div class="foto-exercicio">
+            <img src="/imagens/22.jpg" alt="Rosca Direta com Barra W">
+          </div>
+          <div class="info-exercicio">
+            <span class="tag">Barra W</span>
+            <h3>Rosca Direta c/ Barra W</h3>
+            <p class="series">4 séries | 10-12 repetições</p>
+            <p class="dica">Não jogue os cotovelos para frente nem use impulso com a lombar.</p>
+          </div>
+        </article>
+
+        <article class="item-exercicio">
+          <div class="foto-exercicio">
+            <img src="/imagens/23.jpg" alt="Rosca Martelo com Halteres">
+          </div>
+          <div class="info-exercicio">
+            <span class="tag">Antebraço / Braquial</span>
+            <h3>Rosca Martelo c/ Halteres</h3>
+            <p class="series">3 séries | 12 repetições</p>
+            <p class="dica">Controle a descida para maximizar o trabalho no braquiorradial.</p>
+          </div>
+        </article>
+
+        <article class="item-exercicio">
+          <div class="foto-exercicio">
+            <img src="/imagens/24.jpg" alt="Rosca Concentrada">
+          </div>
+          <div class="info-exercicio">
+            <span class="tag">Isolamento</span>
+            <h3>Rosca Concentrada</h3>
+            <p class="series">3 séries | 12 repetições</p>
+            <p class="dica">Movimento lento e concentrado, sem mover o ombro.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- cards finais -->
+    <section class="cards">
+      <div class="card">
+        <span class="card-icone">💪</span>
+        <p>Aumenta a força e define os músculos</p>
+      </div>
+
+      <div class="card">
+        <span class="card-icone">🏋️‍♀️</span>
+        <p>Melhora a postura e queima calorias</p>
+      </div>
+
+      <div class="card">
+        <span class="card-icone">🧠</span>
+        <p>Supera seus limites a cada treino</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    © 2026 Vida Saudável. Todos os direitos reservados.
+  </footer>
 
 </body>
 </html>

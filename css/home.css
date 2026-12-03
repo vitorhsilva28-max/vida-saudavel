@@ -1,3 +1,4 @@
+/* cores do site */
 :root {
   --fundo: #000000;
   --caixa: #111315;
@@ -13,7 +14,7 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  font-family: 'Segoe UI', Arial, sans-serif;
 }
 
 body {
@@ -25,7 +26,7 @@ body {
   justify-content: space-between;
 }
 
-/* Cabeçalho */
+/* header e menu */
 header {
   display: flex;
   justify-content: space-between;
@@ -39,27 +40,7 @@ header {
 .logo {
   display: flex;
   align-items: center;
-  gap: 14px;
   text-decoration: none;
-}
-
-.logo-icone {
-  width: 48px;
-  height: 48px;
-  background-color: var(--caixa);
-  border: 1px solid var(--borda);
-  border-radius: 14px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  color: var(--verde);
-  transition: all 0.25s ease;
-}
-
-.logo:hover .logo-icone {
-  border-color: var(--verde);
-  background-color: rgba(102, 224, 102, 0.08);
-  transform: translateY(-1px);
 }
 
 .logo-texto {
@@ -68,8 +49,8 @@ header {
   color: var(--texto);
   font-weight: 800;
   font-size: 1.25rem;
-  line-height: 1.05;
-  letter-spacing: 1.2px;
+  line-height: 1.1;
+  letter-spacing: 1px;
 }
 
 .logo-texto .verde {
@@ -90,7 +71,7 @@ header {
   text-decoration: none;
   font-weight: 600;
   font-size: 1.02rem;
-  transition: color 0.2s ease;
+  transition: 0.2s;
 }
 
 .menu a:hover,
@@ -98,6 +79,7 @@ header {
   color: var(--verde);
 }
 
+/* area principal dividida em 2 colunas */
 main {
   flex: 1;
   padding: 10px 5% 40px;
@@ -124,23 +106,23 @@ main {
 
 .titulo {
   color: var(--verde);
-  font-size: clamp(2.6rem, 4.4vw, 4.1rem);
+  font-size: 3.4rem;
   font-weight: 900;
-  line-height: 1.06;
+  line-height: 1.08;
   text-transform: uppercase;
-  letter-spacing: 1.2px;
+  letter-spacing: 1px;
   margin-bottom: 22px;
 }
 
 .subtitulo {
   color: var(--cinza);
-  font-size: 1.18rem;
-  line-height: 1.65;
+  font-size: 1.15rem;
+  line-height: 1.6;
   max-width: 760px;
-  margin-bottom: 48px;
+  margin-bottom: 45px;
 }
 
-
+/* barra de beneficios */
 .beneficios {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -150,18 +132,17 @@ main {
   border-radius: 18px;
   padding: 28px 26px;
   margin-bottom: 34px;
-  transition: border-color 0.2s ease;
+  transition: 0.2s;
 }
 
 .beneficios:hover {
-  border-color: rgba(102, 224, 102, 0.35);
+  border-color: var(--verde);
 }
 
 .beneficio {
   display: flex;
   align-items: center;
   gap: 15px;
-  min-width: 0;
 }
 
 .beneficio:not(:last-child) {
@@ -171,10 +152,9 @@ main {
 
 .icone {
   color: var(--verde);
-  font-size: 2.3rem;
+  font-size: 2.2rem;
   font-weight: bold;
   line-height: 1;
-  flex-shrink: 0;
 }
 
 .texto h3 {
@@ -189,7 +169,7 @@ main {
   font-size: 0.88rem;
 }
 
-
+/* cards de baixo */
 .cards {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -205,9 +185,10 @@ main {
   display: flex;
   align-items: center;
   gap: 20px;
-  transition: transform 0.2s ease, border-color 0.2s ease, background-color 0.2s ease;
+  transition: 0.2s;
 }
 
+/* acende a borda e sobe o card ao passar o mouse */
 .card:hover {
   border-color: var(--verde);
   background-color: var(--hover);
@@ -215,18 +196,18 @@ main {
 }
 
 .card-icone {
-  font-size: 2.6rem;
+  font-size: 2.5rem;
   color: var(--verde);
-  flex-shrink: 0;
 }
 
 .card p {
   color: var(--texto);
-  font-size: 1.12rem;
+  font-size: 1.1rem;
   font-weight: 700;
   line-height: 1.4;
 }
 
+/* lado direito (imagem e botao) */
 .direita {
   display: flex;
   flex-direction: column;
@@ -241,15 +222,15 @@ main {
   justify-content: center;
   width: 100%;
   max-width: 490px;
-  background: radial-gradient(circle at center, rgba(102, 224, 102, 0.08) 0%, var(--caixa) 72%);
+  background-color: var(--caixa);
   border: 1px solid var(--borda);
   border-radius: 26px;
   padding: 36px;
-  transition: border-color 0.25s ease, transform 0.25s ease;
+  transition: 0.2s;
 }
 
 .caixa-imagem:hover {
-  border-color: rgba(102, 224, 102, 0.5);
+  border-color: var(--verde);
   transform: translateY(-3px);
 }
 
@@ -257,7 +238,6 @@ main {
   width: 100%;
   height: auto;
   display: block;
-  object-fit: contain;
 }
 
 .botao {
@@ -272,15 +252,15 @@ main {
   font-size: 1.3rem;
   font-weight: 800;
   text-align: center;
-  letter-spacing: 0.4px;
-  transition: transform 0.15s ease, filter 0.2s ease;
+  transition: 0.2s;
 }
 
 .botao:hover {
-  filter: brightness(1.08);
+  opacity: 0.9;
   transform: scale(1.02);
 }
 
+/* rodape */
 footer {
   border-top: 1px solid var(--borda);
   text-align: center;
@@ -289,7 +269,7 @@ footer {
   font-size: 0.88rem;
 }
 
-
+/* responsivo */
 @media (max-width: 1150px) {
   .principal {
     grid-template-columns: 1fr;
@@ -306,6 +286,10 @@ footer {
 }
 
 @media (max-width: 680px) {
+  .titulo {
+    font-size: 2.2rem;
+  }
+
   .beneficios,
   .cards {
     grid-template-columns: 1fr;

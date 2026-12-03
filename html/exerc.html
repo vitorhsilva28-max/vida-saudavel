@@ -8,17 +8,9 @@
 </head>
 <body>
 
+  <!-- cabeçalho -->
   <header>
     <a href="/html/home.html" class="logo">
-      <div class="logo-icone">
-        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M6.5 6.5v11"/>
-          <path d="M17.5 6.5v11"/>
-          <path d="M3.5 8.5v7"/>
-          <path d="M20.5 8.5v7"/>
-          <path d="M6.5 12h11"/>
-        </svg>
-      </div>
       <div class="logo-texto">
         <span>VIDA</span>
         <span class="verde">SAUDÁVEL</span>
@@ -35,19 +27,20 @@
 
   <main>
     
+    <!-- topo com título e botão -->
     <div class="topo-pagina">
       <div>
-        <h1 class="titulo">TREINO A — PEITO E TRÍCEPS</h1>
-        <p class="subtitulo">Clique em qualquer exercício para ver a foto ampliada e as instruções de execução.</p>
+        <h1 class="titulo">TREINO A - PEITO E TRÍCEPS</h1>
+        <p class="subtitulo">Confira os exercícios, séries e dicas de execução abaixo.</p>
       </div>
 
       <a href="/html/exerc2.html" class="botao">Ir para Treino B →</a>
     </div>
 
-
+    <!-- vídeo e benefícios -->
     <section class="destaque">
       <div class="caixa-video">
-        <video controls poster="/imagens&videos/capa-treinoA.png">
+        <video controls>
           <source src="/imagens&videos/treinoA.mp4" type="video/mp4">
           Seu navegador não suporta a reprodução de vídeo.
         </video>
@@ -88,6 +81,7 @@
       </div>
     </section>
 
+    <!-- exercícios de peito -->
     <section class="grupo-muscular">
       <div class="cabecalho-grupo">
         <h2>Peito</h2>
@@ -95,74 +89,69 @@
       </div>
 
       <div class="grade-exercicios">
-        <article class="item-exercicio" onclick="abrirDetalhes('Supino Inclinado com Halteres', 'Peito Superior', '4 séries • 10 a 12 reps', 'Ajuste o banco entre 30° e 45°. Empurre os halteres para cima mantendo os cotovelos levemente fechados e desça controlando o movimento.', '/imagens&videos/supino-inclinado.png')">
+        <article class="item-exercicio">
           <div class="foto-exercicio">
-            <img src="/imagens&videos/supino-inclinado.png" alt="Supino Inclinado com Halteres" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-            <div class="foto-placeholder">🏋️</div>
+            <img src="/imagens&videos/supino.png" alt="Supino Inclinado com Halteres">
           </div>
           <div class="info-exercicio">
             <span class="tag">Peito Superior</span>
             <h3>Supino Inclinado com Halteres</h3>
-            <p class="series">4 séries • 10–12 repetições</p>
-            <p class="dica">Banco a 30°–45°, descida controlada até a linha do peito.</p>
+            <p class="series">4 séries | 10-12 repetições</p>
+            <p class="dica">Banco a 30°-45°, descida controlada até a linha do peito.</p>
           </div>
         </article>
 
-        <article class="item-exercicio" onclick="abrirDetalhes('Supino Reto com Barra', 'Peito Médio', '4 séries • 8 a 10 reps', 'Deite-se no banco plano com os pés firmes no chão. Desça a barra até tocar levemente o centro do peitoral e empurre de volta.', '/imagens&videos/supino-reto.png')">
+        <article class="item-exercicio">
           <div class="foto-exercicio">
-            <img src="/imagens&videos/supino-reto.png" alt="Supino Reto com Barra" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-            <div class="foto-placeholder">🏋️</div>
+            <img src="/imagens&videos/barra.png" alt="Supino Reto com Barra">
           </div>
           <div class="info-exercicio">
             <span class="tag">Peito Médio</span>
             <h3>Supino Reto com Barra</h3>
-            <p class="series">4 séries • 8–10 repetições</p>
+            <p class="series">4 séries | 8-10 repetições</p>
             <p class="dica">Pegada um pouco mais aberta que os ombros, escápulas firmes.</p>
           </div>
         </article>
 
-        <article class="item-exercicio" onclick="abrirDetalhes('Crucifixo na Polia Baixa', 'Peito Superior / Miolo', '3 séries • 12 a 15 reps', 'Com as polias na posição baixa, traga os cabos para cima e para o centro na altura do peito, contraindo no topo.', '/imagens&videos/crucifixo-polia.png')">
+        <article class="item-exercicio">
           <div class="foto-exercicio">
-            <img src="/imagens&videos/crucifixo-polia.png" alt="Crucifixo na Polia Baixa" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-            <div class="foto-placeholder">🏋️</div>
+            <img src="/imagens&videos/polia.png" alt="Crucifixo na Polia Baixa">
           </div>
           <div class="info-exercicio">
             <span class="tag">Isolador</span>
             <h3>Crucifixo na Polia Baixa</h3>
-            <p class="series">3 séries • 12–15 repetições</p>
+            <p class="series">3 séries | 12-15 repetições</p>
             <p class="dica">Cotovelos semiflexionados durante todo o arco de movimento.</p>
           </div>
         </article>
 
-        <article class="item-exercicio" onclick="abrirDetalhes('Crucifixo Reto com Halteres', 'Abertura Peitoral', '3 séries • 12 repetições', 'No banco reto, abra os braços lateralmente alongando o peitoral e retorne unindo os halteres acima do peito.', '/imagens&videos/crucifixo-halter.png')">
+        <article class="item-exercicio">
           <div class="foto-exercicio">
-            <img src="/imagens&videos/crucifixo-halter.png" alt="Crucifixo Reto com Halteres" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-            <div class="foto-placeholder">🏋️</div>
+            <img src="/imagens&videos/a.png" alt="Crucifixo Reto com Halteres">
           </div>
           <div class="info-exercicio">
             <span class="tag">Alongamento</span>
             <h3>Crucifixo Reto com Halteres</h3>
-            <p class="series">3 séries • 12 repetições</p>
+            <p class="series">3 séries | 12 repetições</p>
             <p class="dica">Evite descer além da linha dos ombros para proteger a articulação.</p>
           </div>
         </article>
 
-        <article class="item-exercicio" onclick="abrirDetalhes('Mergulho nas Paralelas', 'Peito Inferior e Tríceps', '3 séries • 8 a 12 reps', 'Incline levemente o tronco à frente para enfatizar a parte inferior do peitoral ao descer entre as barras paralelas.', '/imagens&videos/mergulho-paralelas.png')">
+        <article class="item-exercicio">
           <div class="foto-exercicio">
-            <img src="/imagens&videos/mergulho-paralelas.png" alt="Mergulho nas Paralelas" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-            <div class="foto-placeholder">🏋️</div>
+            <img src="/imagens/paralelas.png" alt="Mergulho nas Paralelas">
           </div>
           <div class="info-exercicio">
             <span class="tag">Peito Inferior</span>
             <h3>Mergulho nas Paralelas</h3>
-            <p class="series">3 séries • 8–12 repetições</p>
+            <p class="series">3 séries | 8-12 repetições</p>
             <p class="dica">Tronco levemente inclinado à frente e cotovelos controlados.</p>
           </div>
         </article>
       </div>
     </section>
 
-
+    <!-- exercícios de tríceps -->
     <section class="grupo-muscular">
       <div class="cabecalho-grupo">
         <h2>Tríceps</h2>
@@ -170,48 +159,45 @@
       </div>
 
       <div class="grade-exercicios">
-        <article class="item-exercicio" onclick="abrirDetalhes('Tríceps Pulley', 'Cabeça Lateral', '4 séries • 12 repetições', 'Mantenha os cotovelos colados ao tronco e empurre a barra ou corda para baixo até estender totalmente os braços.', '/imagens&videos/triceps-pulley.png')">
+        <article class="item-exercicio">
           <div class="foto-exercicio">
-            <img src="/imagens&videos/triceps-pulley.png" alt="Tríceps Pulley" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-            <div class="foto-placeholder">💪</div>
+            <img src="/imagens/trA.png" alt="Tríceps Pulley">
           </div>
           <div class="info-exercicio">
             <span class="tag">Polia Alta</span>
             <h3>Tríceps Pulley</h3>
-            <p class="series">4 séries • 12 repetições</p>
+            <p class="series">4 séries | 12 repetições</p>
             <p class="dica">Cotovelos fixos ao lado do corpo, sem balançar o tronco.</p>
           </div>
         </article>
 
-        <article class="item-exercicio" onclick="abrirDetalhes('Tríceps Testa com Barra', 'Cabeça Longa', '3 séries • 10 a 12 reps', 'Deitado no banco reto, flexione apenas os cotovelos levando a barra em direção à testa e estenda novamente.', '/imagens&videos/triceps-testa.png')">
+        <article class="item-exercicio">
           <div class="foto-exercicio">
-            <img src="/imagens&videos/triceps-testa.png" alt="Tríceps Testa com Barra" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-            <div class="foto-placeholder">💪</div>
+            <img src="/imagens/trB.png" alt="Tríceps Testa com Barra">
           </div>
           <div class="info-exercicio">
             <span class="tag">Banco Reto</span>
             <h3>Tríceps Testa com Barra</h3>
-            <p class="series">3 séries • 10–12 repetições</p>
+            <p class="series">3 séries | 10-12 repetições</p>
             <p class="dica">Mantenha os cotovelos apontados para o teto durante a execução.</p>
           </div>
         </article>
 
-        <article class="item-exercicio" onclick="abrirDetalhes('Tríceps Francês com Halter', 'Cabeça Longa', '3 séries • 12 repetições', 'Sentado ou em pé, segure o halter acima da cabeça com as duas mãos, desça atrás da nuca e estenda para cima.', '/imagens&videos/triceps-frances.png')">
+        <article class="item-exercicio">
           <div class="foto-exercicio">
-            <img src="/imagens&videos/triceps-frances.png" alt="Tríceps Francês com Halter" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-            <div class="foto-placeholder">💪</div>
+            <img src="/imagens/trC.png" alt="Tríceps Francês com Halter">
           </div>
           <div class="info-exercicio">
             <span class="tag">Acima da Cabeça</span>
             <h3>Tríceps Francês com Halter</h3>
-            <p class="series">3 séries • 12 repetições</p>
+            <p class="series">3 séries | 12 repetições</p>
             <p class="dica">Alongamento máximo do tríceps na descida atrás da cabeça.</p>
           </div>
         </article>
       </div>
     </section>
 
-
+    <!-- cards finais -->
     <section class="cards">
       <div class="card">
         <span class="card-icone">💪</span>
@@ -230,54 +216,9 @@
     </section>
   </main>
 
-
-  <div class="modal" id="modal-exercicio" onclick="fecharModal(event)">
-    <div class="modal-caixa">
-      <button type="button" class="fechar" onclick="fecharModalDireto()">✕</button>
-      <div class="modal-imagem">
-        <img id="modal-img" src="" alt="" onerror="this.style.display='none'; document.getElementById('modal-fallback').style.display='flex';">
-        <div id="modal-fallback" class="foto-placeholder grande">🏋️</div>
-      </div>
-      <div class="modal-texto">
-        <span class="tag" id="modal-tag"></span>
-        <h3 id="modal-titulo"></h3>
-        <p class="series" id="modal-series"></p>
-        <p class="descricao" id="modal-desc"></p>
-      </div>
-    </div>
-  </div>
-
   <footer>
     © 2026 Vida Saudável. Todos os direitos reservados.
   </footer>
 
-  <script>
-    function abrirDetalhes(titulo, tag, series, desc, imgSrc) {
-      const img = document.getElementById('modal-img');
-      const fallback = document.getElementById('modal-fallback');
-
-      img.style.display = 'block';
-      fallback.style.display = 'none';
-      img.src = imgSrc;
-      img.alt = titulo;
-
-      document.getElementById('modal-titulo').textContent = titulo;
-      document.getElementById('modal-tag').textContent = tag;
-      document.getElementById('modal-series').textContent = series;
-      document.getElementById('modal-desc').textContent = desc;
-
-      document.getElementById('modal-exercicio').classList.add('aberto');
-    }
-
-    function fecharModal(e) {
-      if (e.target.id === 'modal-exercicio') {
-        fecharModalDireto();
-      }
-    }
-
-    function fecharModalDireto() {
-      document.getElementById('modal-exercicio').classList.remove('aberto');
-    }
-  </script>
 </body>
 </html>

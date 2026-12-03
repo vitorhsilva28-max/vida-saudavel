@@ -1,104 +1,223 @@
 <!DOCTYPE html>
-<html lang="pt-br">
-
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Vida Saudável</title>
-    <link rel="stylesheet" href="/css/exerc3.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vida Saudável - Exercícios (Treino C)</title>
+  <link rel="stylesheet" href="/css/exerc.css">
 </head>
-
 <body>
 
-    <header class="header">
-        <nav class="nav-menu">
-            <a href="/html/home.html">Home</a>
-            <a href="/html/exerc.html" class="active">Exercícios</a>
-            <a href="/html/metas.html">Metas</a>
-        </nav>
-    </header>
+  <!-- cabeçalho -->
+  <header>
+    <a href="/html/home.html" class="logo">
+      <div class="logo-texto">
+        <span>VIDA</span>
+        <span class="verde">SAUDÁVEL</span>
+      </div>
+    </a>
 
-    <div class="logo">
-        <span class="logo-icon">🏋️‍♀️</span>
-        <div class="logo-text">
-            <span>VIDA</span>
-            <span>SAUDÁVEL</span>
-        </div>
+    <nav class="menu">
+      <a href="/html/home.html">Home</a>
+      <a href="/html/exerc.html" class="ativo">Exercícios</a>
+      <a href="/html/metas.html">Metas</a>
+      <a href="/html/evolucao.html">Evolução</a>
+    </nav>
+  </header>
+
+  <main>
+    
+    <!-- titulo da pagina -->
+    <div class="topo-pagina">
+      <div>
+        <h1 class="titulo">TREINO C - PERNAS E OMBROS</h1>
+        <p class="subtitulo">Confira os exercícios, séries e dicas de execução abaixo.</p>
+      </div>
     </div>
 
-    <h1 class="hero-title">Treino C</h1>
+    <!-- video e beneficios -->
+    <section class="destaque">
+      <div class="caixa-video">
+        <video controls>
+          <source src="/imagens&videos/TreinoC.mp4" type="video/mp4">
+          Seu navegador não suporta a reprodução de vídeo.
+        </video>
+      </div>
 
-    <main class="main-container">
-
-        <section class="content-top">
-
-            <div class="content-left">
-
-                <div class="texto-lista">
-
-                    <h2>Músculos trabalhados</h2>
-
-                    <h3>Quadríceps, Posterior, Glúteos e Ombros (8 exercícios)</h3>
-
-                    <ul>
-                        <li>Agachamento Livre c/ Barra</li>
-                        <li>Leg Press 45°</li>
-                        <li>Cadeira Extensora</li>
-                        <li>Mesa Flexora</li>
-                        <li>Elevação Pélvica</li>
-                        <li>Desenvolvimento c/ Halteres</li>
-                        <li>Elevação Lateral na Polia</li>
-                        <li>Elevação de Panturrilha em Pé</li>
-                    </ul>
-
-                    <h2>Principais benefícios</h2>
-
-                    <ul>
-                        <li>Promove o fortalecimento completo dos membros inferiores</li>
-                        <li>Contribui para o desenvolvimento do deltoide</li>
-                        <li>Ajuda na simetria corporal e na melhora da postura</li>
-                        <li>Proporciona alto gasto calórico ao acionar grandes grupos musculares em uma única sessão</li>
-                    </ul>
-
-                </div>
-
-                <a href="/html/home.html" class="btn-Treino-B">
-                    Home
-                </a>
-
+      <div class="caixa-beneficios">
+        <h2>Principais Benefícios</h2>
+        <ul class="lista-beneficios">
+          <li>
+            <span class="check">✓</span>
+            <div>
+              <strong>Fortalecimento dos membros inferiores</strong>
+              <p>Trabalho completo de quadríceps, posteriores, glúteos e panturrilhas.</p>
             </div>
-
-            <div class="content-right">
-                <div class="video-container">
-                    <iframe src="/imagens&videos/TreinoC.mp4"
-                        title="TREINO DE PERNAS E OMBROS"
-                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                        allowfullscreen></iframe>
-                </div>
+          </li>
+          <li>
+            <span class="check">✓</span>
+            <div>
+              <strong>Desenvolvimento completo do deltoide</strong>
+              <p>Estímulo direto para ombros mais fortes, definidos e estáveis.</p>
             </div>
-
-        </section>
-
-        <section class="cards-grid">
-
-            <div class="card">
-                <span class="card-icon">🦵</span>
-                <p>Fortaleça pernas e ombros.</p>
+          </li>
+          <li>
+            <span class="check">✓</span>
+            <div>
+              <strong>Simetria corporal e postura</strong>
+              <p>Equilíbrio muscular entre membros superiores e inferiores.</p>
             </div>
-
-            <div class="card">
-                <span class="card-icon">🏋️‍♀️</span>
-                <p>Ganhe massa e firmeza.</p>
+          </li>
+          <li>
+            <span class="check">✓</span>
+            <div>
+              <strong>Alto gasto calórico</strong>
+              <p>Aciona grandes grupos musculares na mesma sessão de treino.</p>
             </div>
+          </li>
+        </ul>
+      </div>
+    </section>
 
-            <div class="card">
-                <span class="card-icon">💪</span>
-                <p>Constância gera resultados.</p>
-            </div>
+    <!-- exercicios de perna -->
+    <section class="grupo-muscular">
+      <div class="cabecalho-grupo">
+        <h2>Quadríceps, Posterior e Glúteos</h2>
+        <span class="badge">6 exercícios</span>
+      </div>
 
-        </section>
+      <div class="grade-exercicios">
+        <!-- card do exercicio (no css o hover faz ele subir e acender a borda) -->
+        <article class="item-exercicio">
+          <div class="foto-exercicio">
+            <img src="/imagens/31.jpg" alt="Agachamento Livre com Barra">
+          </div>
+          <div class="info-exercicio">
+            <span class="tag">Pernas Completo</span>
+            <h3>Agachamento Livre c/ Barra</h3>
+            <p class="series">4 séries | 8-10 repetições</p>
+            <p class="dica">Abdômen travado, coluna neutra e joelhos alinhados com a ponta dos pés.</p>
+          </div>
+        </article>
 
-    </main>
+        <article class="item-exercicio">
+          <div class="foto-exercicio">
+            <img src="/imagens/32.jpg" alt="Leg Press 45°">
+          </div>
+          <div class="info-exercicio">
+            <span class="tag">Quadríceps</span>
+            <h3>Leg Press 45°</h3>
+            <p class="series">4 séries | 10-12 repetições</p>
+            <p class="dica">Não tire o quadril do banco no ponto mais baixo da descida.</p>
+          </div>
+        </article>
+
+        <article class="item-exercicio">
+          <div class="foto-exercicio">
+            <img src="/imagens/33.jpg" alt="Cadeira Extensora">
+          </div>
+          <div class="info-exercicio">
+            <span class="tag">Isolador</span>
+            <h3>Cadeira Extensora</h3>
+            <p class="series">3 séries | 12-15 repetições</p>
+            <p class="dica">Segure 1 segundo no topo da extensão para máxima contração.</p>
+          </div>
+        </article>
+
+        <article class="item-exercicio">
+          <div class="foto-exercicio">
+            <img src="/imagens/34.jpg" alt="Mesa Flexora">
+          </div>
+          <div class="info-exercicio">
+            <span class="tag">Posterior</span>
+            <h3>Mesa Flexora</h3>
+            <p class="series">3 séries | 12 repetições</p>
+            <p class="dica">Mantenha o quadril pressionado contra o banco durante todo o movimento.</p>
+          </div>
+        </article>
+
+        <article class="item-exercicio">
+          <div class="foto-exercicio">
+            <img src="/imagens/41.jpg" alt="Elevação Pélvica">
+          </div>
+          <div class="info-exercicio">
+            <span class="tag">Glúteos</span>
+            <h3>Elevação Pélvica</h3>
+            <p class="series">4 séries | 10-12 repetições</p>
+            <p class="dica">Olhar voltado para frente e contração máxima dos glúteos no topo.</p>
+          </div>
+        </article>
+
+        <article class="item-exercicio">
+          <div class="foto-exercicio">
+            <img src="/imagens/42.jpg" alt="Elevação de Panturrilha em Pé">
+          </div>
+          <div class="info-exercicio">
+            <span class="tag">Panturrilhas</span>
+            <h3>Elevação de Panturrilha em Pé</h3>
+            <p class="series">4 séries | 15 repetições</p>
+            <p class="dica">Amplitude máxima e sem quicar no final da descida.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- exercicios de ombros -->
+    <section class="grupo-muscular">
+      <div class="cabecalho-grupo">
+        <h2>Ombros</h2>
+        <span class="badge">2 exercícios</span>
+      </div>
+
+      <div class="grade-exercicios">
+        <article class="item-exercicio">
+          <div class="foto-exercicio">
+            <img src="/imagens/43.jpg" alt="Desenvolvimento com Halteres">
+          </div>
+          <div class="info-exercicio">
+            <span class="tag">Deltoide Geral</span>
+            <h3>Desenvolvimento c/ Halteres</h3>
+            <p class="series">4 séries | 10-12 repetições</p>
+            <p class="dica">Cotovelos levemente à frente da linha do tronco para proteger os ombros.</p>
+          </div>
+        </article>
+
+        <article class="item-exercicio">
+          <div class="foto-exercicio">
+            <img src="/imagens/44.jpg" alt="Elevação Lateral na Polia">
+          </div>
+          <div class="info-exercicio">
+            <span class="tag">Deltoide Lateral</span>
+            <h3>Elevação Lateral na Polia</h3>
+            <p class="series">3 séries | 12-15 repetições</p>
+            <p class="dica">Suba até a linha do ombro sem encolher o trapézio.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- cards finais -->
+    <section class="cards">
+      <div class="card">
+        <span class="card-icone">🦵</span>
+        <p>Fortaleça pernas e ombros</p>
+      </div>
+
+      <div class="card">
+        <span class="card-icone">🏋️‍♀️</span>
+        <p>Ganhe massa e firmeza</p>
+      </div>
+
+      <div class="card">
+        <span class="card-icone">💪</span>
+        <p>Constância gera resultados</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    © 2026 Vida Saudável. Todos os direitos reservados.
+  </footer>
 
 </body>
 </html>
