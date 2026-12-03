@@ -130,7 +130,7 @@ main {
 /* video e beneficios */
 .destaque {
   display: grid;
-  grid-template-columns: 1.25fr 0.75fr;
+  grid-template-columns: 1.25fr 0.75fr; /* divide video maior e lista menor */
   gap: 26px;
   margin-bottom: 45px;
 }
@@ -240,7 +240,7 @@ main {
 
 .grade-exercicios {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); /* encaixa os cards automatico na tela */
   gap: 20px;
 }
 

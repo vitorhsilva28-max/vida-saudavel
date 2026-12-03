@@ -1,19 +1,19 @@
-<!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Vida Saudável - Evolução Mensal</title>
-  <link rel="stylesheet" href="/css/evolucao.css">
+<!DOCTYPE html> 
+<html lang="pt-BR"> 
+<head> 
+  <meta charset="UTF-8"> 
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- adapta pro celular -->
+  <title>Vida Saudável - Evolução Mensal</title> 
+  <link rel="stylesheet" href="/css/evolucao.css"> 
 </head>
-<body>
-
-  <!-- cabeçalho -->
+<body> 
+ 
+  <!-- topo com logo e menu -->
   <header>
-    <a href="/html/home.html" class="logo">
+    <a href="/html/home.html" class="logo"> 
       <div class="texto-logo">
         <span>VIDA</span>
-        <span class="destaque-logo">SAUDÁVEL</span>
+        <span class="destaque-logo">SAUDÁVEL</span> <!-- texto verde -->
       </div>
     </a>
 
@@ -21,18 +21,17 @@
       <a href="/html/home.html">Home</a>
       <a href="/html/exerc.html">Exercícios</a>
       <a href="/html/metas.html">Metas</a>
-      <a href="/html/evolucao.html" class="ativo">Evolução</a>
+      <a href="/html/evolucao.html" class="ativo">Evolução</a> <!-- pagina atual -->
     </nav>
   </header>
 
   <main>
-    <!-- titulo da pagina -->
     <section class="titulo-pagina">
       <h1>ACOMPANHE SUA EVOLUÇÃO</h1>
       <p>Registre suas medidas, cargas e frequência para visualizar seu progresso mês a mês.</p>
     </section>
 
-    <!-- 4 cards de resumo (no css o hover acende a borda e sobe o card) -->
+    <!-- 4 cards de resumo -->
     <section class="grade-resumo">
       <div class="cartao">
         <div class="titulo-cartao">Peso Atual</div>
@@ -59,7 +58,7 @@
       </div>
     </section>
 
-    <!-- area do grafico de barras -->
+    <!-- grafico de barras -->
     <section class="area-grafico">
       <div class="topo-grafico">
         <h2>Histórico de Peso (kg)</h2>
@@ -70,7 +69,7 @@
         </div>
       </div>
 
-      <!-- colunas com a altura definida direto no style -->
+      <!-- altura das barras definida direto no style -->
       <div class="grafico-barras">
         <div class="coluna">
           <span class="valor-barra">80.0</span>
@@ -94,7 +93,6 @@
         </div>
       </div>
 
-      <!-- nomes dos meses embaixo das barras -->
       <div class="meses-grafico">
         <span class="nome-mes">Jul</span>
         <span class="nome-mes">Ago</span>
@@ -108,7 +106,7 @@
     <section class="grade-inferior">
       <div class="caixa">
         <h2>Registro Mensal Detalhado</h2>
-        <div class="area-tabela">
+        <div class="area-tabela"> <!-- cria scroll horizontal no celular -->
           <table>
             <thead>
               <tr>
@@ -170,7 +168,7 @@
       <div class="caixa">
         <h2>Registrar Novo Mês</h2>
         <form>
-          <div class="linha-form">
+          <div class="linha-form"> <!-- 2 campos lado a lado -->
             <div class="campo">
               <label for="mes">Mês</label>
               <select id="mes" required>
@@ -178,7 +176,7 @@
                 <option value="Ago">Agosto</option>
                 <option value="Set">Setembro</option>
                 <option value="Out">Outubro</option>
-                <option value="Nov" selected>Novembro</option>
+                <option value="Nov" selected>Novembro</option> <!-- ja vem selecionado -->
                 <option value="Dez">Dezembro</option>
               </select>
             </div>
@@ -191,7 +189,7 @@
           <div class="linha-form">
             <div class="campo">
               <label for="peso">Peso (kg)</label>
-              <input type="number" step="0.1" id="peso" placeholder="Ex: 75.8" required>
+              <input type="number" step="0.1" id="peso" placeholder="Ex: 75.8" required> <!-- step 0.1 aceita numero com virgula -->
             </div>
             <div class="campo">
               <label for="massa">Massa Magra (kg)</label>

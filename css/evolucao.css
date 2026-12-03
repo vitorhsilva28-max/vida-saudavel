@@ -1,4 +1,4 @@
-/* cores do site */
+/* variaveis de cor pra nao ter que ficar decorando codigo */
 :root {
   --fundo: #000000;
   --caixa: #111315;
@@ -10,25 +10,26 @@
   --borda: #22262a;
 }
 
+/* reset basico pro navegador nao baguncar as margens */
 * {
   margin: 0;
   padding: 0;
-  box-sizing: border-box;
+  box-sizing: border-box; /* importante: faz o padding nao aumentar a caixa */
   font-family: 'Segoe UI', Arial, sans-serif;
 }
 
 body {
   background-color: var(--fundo);
   color: var(--texto);
-  min-height: 100vh;
+  min-height: 100vh; /* ocupa a tela inteira */
   display: flex;
-  flex-direction: column;
+  flex-direction: column; /* empilha header, main e footer */
 }
 
 /* header e menu */
 header {
   display: flex;
-  justify-content: space-between;
+  justify-content: space-between; /* joga logo pra esquerda e menu pra direita */
   align-items: center;
   padding: 25px 6%;
   flex-wrap: wrap;
@@ -59,7 +60,7 @@ header {
 .menu {
   background-color: var(--fundo-menu);
   padding: 10px 28px;
-  border-radius: 50px;
+  border-radius: 50px; /* deixa arredondado tipo pilula */
   display: flex;
   gap: 28px;
 }
@@ -77,13 +78,13 @@ header {
   color: var(--verde);
 }
 
-/* parte principal */
+/* conteudo principal */
 main {
-  flex: 1;
+  flex: 1; /* empurra o footer la pra baixo */
   padding: 20px 6% 60px;
   max-width: 1300px;
   width: 100%;
-  margin: 0 auto;
+  margin: 0 auto; /* centraliza na tela */
 }
 
 .titulo-pagina {
@@ -104,10 +105,10 @@ main {
   font-size: 1rem;
 }
 
-/* cards de resumo */
+/* 4 cards de resumo */
 .grade-resumo {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(4, 1fr); /* 4 colunas iguais */
   gap: 20px;
   margin-bottom: 40px;
 }
@@ -120,7 +121,7 @@ main {
   transition: 0.2s;
 }
 
-/* acende a borda e sobe o cartao ao passar o mouse */
+/* sobe um pouco e acende a borda no hover */
 .cartao:hover {
   border-color: var(--verde);
   transform: translateY(-2px);
@@ -147,7 +148,7 @@ main {
   color: var(--verde);
 }
 
-/* grafico de barras */
+/* parte do grafico */
 .area-grafico {
   background-color: var(--caixa);
   border: 1px solid var(--borda);
@@ -194,7 +195,7 @@ main {
 
 .grafico-barras {
   display: flex;
-  align-items: flex-end;
+  align-items: flex-end; /* faz as barras crescerem de baixo pra cima */
   justify-content: space-around;
   height: 230px;
   padding-top: 30px;
@@ -222,7 +223,7 @@ main {
 .barra {
   width: 100%;
   background-color: var(--verde);
-  border-radius: 8px 8px 0 0;
+  border-radius: 8px 8px 0 0; /* arredonda so em cima */
   min-height: 12px;
 }
 
@@ -245,7 +246,7 @@ main {
 /* tabela e formulario */
 .grade-inferior {
   display: grid;
-  grid-template-columns: 1.6fr 1fr;
+  grid-template-columns: 1.6fr 1fr; /* esquerda maior pra tabela e direita menor pro form */
   gap: 28px;
 }
 
@@ -263,12 +264,12 @@ main {
 }
 
 .area-tabela {
-  overflow-x: auto;
+  overflow-x: auto; /* cria scroll horizontal se nao couber na tela */
 }
 
 table {
   width: 100%;
-  border-collapse: collapse;
+  border-collapse: collapse; /* tira espaco duplo entre as bordas */
   text-align: left;
 }
 
@@ -288,11 +289,11 @@ td {
   color: var(--texto);
 }
 
+/* tira a linha de baixo do ultimo item da tabela */
 tr:last-child td {
   border-bottom: none;
 }
 
-/* destaca a linha da tabela ao passar o mouse */
 tr:hover td {
   background-color: var(--caixa-hover);
 }
@@ -307,7 +308,7 @@ tr:hover td {
 }
 
 .campo label {
-  display: block;
+  display: block; /* joga o input pra linha de baixo */
   font-size: 0.85rem;
   color: var(--texto-cinza);
   margin-bottom: 6px;
@@ -322,7 +323,7 @@ tr:hover td {
   padding: 11px 14px;
   border-radius: 10px;
   font-size: 0.95rem;
-  outline: none;
+  outline: none; /* tira a borda azul padrao quando clica */
   transition: 0.2s;
 }
 
@@ -333,7 +334,7 @@ tr:hover td {
 
 .linha-form {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: 1fr 1fr; /* dois inputs lado a lado */
   gap: 12px;
 }
 
@@ -365,20 +366,21 @@ footer {
   font-size: 0.85rem;
 }
 
-/* responsivo */
+/* responsivo tablet */
 @media (max-width: 900px) {
   .grade-resumo {
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(2, 1fr); /* cai pra 2 colunas */
   }
 
   .grade-inferior {
-    grid-template-columns: 1fr;
+    grid-template-columns: 1fr; /* form vai pra baixo da tabela */
   }
 }
 
+/* responsivo celular */
 @media (max-width: 600px) {
   .grade-resumo {
-    grid-template-columns: 1fr;
+    grid-template-columns: 1fr; /* 1 card por linha */
   }
 
   .titulo-pagina h1 {

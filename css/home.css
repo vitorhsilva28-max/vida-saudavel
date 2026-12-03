@@ -10,6 +10,7 @@
   --borda: #22262a;
 }
 
+/* zera espacos padrao do navegador */
 * {
   margin: 0;
   padding: 0;
@@ -92,7 +93,7 @@ main {
 
 .principal {
   display: grid;
-  grid-template-columns: 1.35fr 0.65fr;
+  grid-template-columns: 1.35fr 0.65fr; /* esquerda maior pro texto e direita menor pra imagem */
   gap: 64px;
   align-items: center;
   width: 100%;
@@ -145,6 +146,7 @@ main {
   gap: 15px;
 }
 
+/* linha divisoria entre os itens menos no ultimo */
 .beneficio:not(:last-child) {
   border-right: 1px solid var(--borda);
   padding-right: 16px;
@@ -188,13 +190,6 @@ main {
   transition: 0.2s;
 }
 
-/* acende a borda e sobe o card ao passar o mouse */
-.card:hover {
-  border-color: var(--verde);
-  background-color: var(--hover);
-  transform: translateY(-3px);
-}
-
 .card-icone {
   font-size: 2.5rem;
   color: var(--verde);
@@ -227,6 +222,13 @@ main {
   border-radius: 26px;
   padding: 36px;
   transition: 0.2s;
+}
+
+/* acende a borda e sobe o card ao passar o mouse */
+.card:hover {
+  border-color: var(--verde);
+  background-color: var(--hover);
+  transform: translateY(-3px);
 }
 
 .caixa-imagem:hover {
@@ -277,11 +279,11 @@ footer {
   }
 
   .beneficios {
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(2, 1fr); /* cai pra 2 colunas no tablet */
   }
 
   .beneficio:nth-child(2) {
-    border-right: none;
+    border-right: none; /* tira a borda da direita do segundo item na quebra */
   }
 }
 
@@ -295,6 +297,7 @@ footer {
     grid-template-columns: 1fr;
   }
 
+  /* troca a linha divisoria da direita pra baixo no celular */
   .beneficio:not(:last-child) {
     border-right: none;
     border-bottom: 1px solid var(--borda);
